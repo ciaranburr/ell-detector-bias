@@ -1,0 +1,19 @@
+# Python 3.10+. Colab already has everything here except kagglehub, pyspellchecker, symspellpy and
+# language-tool-python, which the notebook installs on its first run.
+numpy>=1.26
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.5
+statsmodels>=0.14.2
+matplotlib>=3.9
+tqdm>=4.66
+ipykernel>=6.29
+torch>=2.4
+transformers>=4.46
+accelerate>=1.0
+bitsandbytes>=0.45  # 8- and 4-bit loading for Binoculars on GPUs with less than 40 GB
+kagglehub>=0.3
+pyspellchecker>=0.8
+symspellpy>=6.7
+language-tool-python>=3.0  # grammar counts; needs Java 17+ (installed automatically on Colab)
+requests>=2.31

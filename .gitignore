@@ -1,0 +1,19 @@
+# Run outputs and downloaded data (the datasets can't be redistributed)
+outputs/
+data/
+*.zip
+
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Credentials
+kaggle.json
+.env
+
+# OS
+.DS_Store

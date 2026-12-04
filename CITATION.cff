@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite it as below."
+title: "Do AI-text detectors falsely flag English learners?"
+abstract: >-
+  Compares how often three open-source AI-text detectors (RoBERTa, GPT-2 XL perplexity and Binoculars) and two
+  detectors fine-tuned on student essays falsely flag essays by English language learners and by their classmates
+  in PERSUADE 2.0, at matched thresholds and with controls for essay score, grade, prompt and length.
+type: software
+authors:
+  - family-names: Tamboli
+    given-names: Archit
+  - family-names: Burr
+    given-names: Ciaran
+  - family-names: Peddakama
+    given-names: Rishi
+  - family-names: Duvva
+    given-names: Rithik
+repository-code: "https://github.com/ciaranburr/ell-detector-bias"
+license: MIT
+keywords:
+  - AI-text detection
+  - fairness
+  - English language learners
+  - natural language processing
